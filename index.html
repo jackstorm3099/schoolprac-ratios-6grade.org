@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nexus Games</title>
+
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1f1f1f;
+      border-radius: 12px;
+      padding: 10px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    a {
+      color: cyan;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Nexus Games</h1>
+
+<div class="games">
+
+  <div class="card">
+    <h2>Tetris</h2>
+
+    <iframe src="https://tetris.com/play-tetris"></iframe>
+  </div>
+
+  <div class="card">
+    <h2>2048</h2>
+
+    <iframe src="https://play2048.co/"></iframe>
+  </div>
+
+</div>
+
+</body>
+</html>
